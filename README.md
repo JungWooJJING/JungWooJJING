@@ -50,7 +50,7 @@
 |:---:|:---:|:---|
 | **Pay1oad** | 2024.03 ~ 2026.08 | - |
 | **SSA (Software Security Assessment) Lab** | 2025.07 ~ present | Graduate Researcher |
-| **Hspace Knights Frontier** | 2025.09 ~ 2026.04 | - |
+| **HSPACE Knights Frontier** | 2025.09 ~ 2026.04 | - |
 
 ---
 
