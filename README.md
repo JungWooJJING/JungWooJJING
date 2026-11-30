@@ -93,7 +93,6 @@ LLM-based CTF solving program
 - 🎓 **Gachon University** — M.S. in Information Security (In Progress)
   - SSA (Software Security Assessment) Lab
 - 🏫 **Gachon University** — B.S. in Computer Engineering (2021.03 ~ 2026)
-- 🏆 **P4C (System Hacking Study)** — TOP 3 Completion (2025.03 ~ 2025.05)
 - 📄 **Conference** — LLM 기반 소프트웨어 취약점 분석 연구 동향 및 기술적 챌린지 분석 | 한국정보보호학회
 
 ---
